@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.env
+node_modules/
+dist/
+backend/uploads/
+
+# Python environments
+.venv/
+venv/
+
+# Environment secrets
+.env.*
+!.env.example
+
+# Local databases
+*.db
+*.sqlite3
+
+# Uploaded files
+uploads/
