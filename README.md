@@ -1,4 +1,4 @@
-# CiviLens – Full-stack prototype
+# CiviLens 
 
 CiviLens is a demonstrative citizen-government service prototype with separate RTI and grievance workflows, citizen and government roles, AI-assisted drafting, department recommendations, synthetic transparency metrics, deadlines, document uploads, activity history and a WebSocket event channel.
 
@@ -7,7 +7,7 @@ CiviLens is a demonstrative citizen-government service prototype with separate R
 ## Run on Windows
 
 1. Install Docker Desktop and start it.
-2. Extract this folder. Open PowerShell in the extracted `civilens-prototype` folder.
+2. Extract this folder. Open PowerShell in the extracted `civilens` folder.
 3. Run:
 
    ```powershell
